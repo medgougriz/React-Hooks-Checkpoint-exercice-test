@@ -7,13 +7,13 @@ export default function Home() {
     {
       title: "Inception",
       description: "A mind-bending thriller by Christopher Nolan.",
-      posterURL: "https://m.media-amazon.com/images/I/51s+z5z5Z-L._AC_.jpg",
+      posterURL: "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS18YUQ61YMwOYJxZazL-hFYQdkuvJpNZfQUA&s",
       rating: 9,
     },
     {
       title: "Interstellar",
       description: "Exploration of space and time.",
-      posterURL: "https://m.media-amazon.com/images/I/71n58z5z5ZL._AC_SL1000_.jpg",
+      posterURL: "https://cinedweller.com/wp-content/uploads/2020/09/jungle-affiche-400x650.jpg.webp",
       rating: 8,
     },
   ]);
